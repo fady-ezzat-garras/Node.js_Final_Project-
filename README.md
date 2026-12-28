@@ -52,6 +52,7 @@ Versions below are the releases locked in `package-lock.json`.
 ├── utils/
 │   └── sendEmail.js          # Nodemailer helper
 ├── .env.example              # Environment variable template
+├── .gitignore
 ├── package.json
 └── server.js                 # App entry point
 ```
@@ -74,7 +75,7 @@ npm install
 
 ### Environment variables
 
-Create a `.env` file in the project root. Copy the template and replace the placeholders with your own values:
+Create a `.env` file in the project root. Copy the template and replace the placeholders with your own values. Do not commit `.env`; it is listed in `.gitignore`.
 
 ```bash
 cp .env.example .env
